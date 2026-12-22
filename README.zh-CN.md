@@ -8,9 +8,9 @@
 
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE) [![Deploy](https://github.com/shuaistack/umi-react-admin/actions/workflows/deploy.yml/badge.svg?branch=master)](https://github.com/shuaistack/umi-react-admin/actions/workflows/deploy.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.zh-CN.md)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE) [![Deploy](https://github.com/shuaistack/umi-react-admin/actions/workflows/deploy.yml/badge.svg?branch=master)](https://github.com/shuaistack/umi-react-admin/actions/workflows/deploy.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.zh-CN.md)
 
-`umi-react-admin` 是基于 **Umi Max 4 + React 19 + Ant Design 6 + ProComponents** 的开源后台模板。和多数模板不同，它的演示内容讲的是**同一个故事**：一个虚构的「物联网监测运营平台」——243 台监测站、近 90 天告警、由告警派生的工单、86 名运维人员、角色权限与操作审计，工作台上的每个数字都由这些明细实时聚合，经得起推敲。
+`umi-react-admin` 是基于 **Umi Max 4 + React 19 + Ant Design 6 + ProComponents** 的源码可用后台模板。和多数模板不同，它的演示内容讲的是**同一个故事**：一个虚构的「物联网监测运营平台」——243 台监测站、近 90 天告警、由告警派生的工单、86 名运维人员、角色权限与操作审计，工作台上的每个数字都由这些明细实时聚合，经得起推敲。
 
 **[在线演示](https://shuaistack.github.io/umi-react-admin/)** —— 登录页提供五种角色的一键体验（`admin` 管理员 / `lead` 值班长 / `operator` 运维工程师 / `analyst` 数据分析员 / `guest` 访客），共用同一份演示数据，可直接对比菜单、按钮与接口层的权限差异（见 `docs/demo/role-matrix.md`）。
 
@@ -148,9 +148,9 @@ Vercel、Docker 与 Cloudflare Pages 强制 CSP，并设置 `X-Content-Type-Opti
 
 ## 第三方许可说明
 
-本项目按 **MIT** 分发（见 [LICENSE](./LICENSE)），但以下第三方内容**不随 MIT 一并授权**：
+第三方组件和数据保留各自的许可。
 
-- **TinyMCE 8**：GPL-2.0-or-later 或 Tiny 商业许可双轨。本模板**自托管** npm 中的 TinyMCE（随富文本路由的异步 chunk 分发，不依赖 Tiny Cloud 与 API key），编辑器以 `license_key: 'gpl'` 运行。模板按 MIT 分发不等于授予 TinyMCE 闭源商用权利：对外提供包含 TinyMCE 的构建产物即构成分发，须遵守 GPL；闭源商用请购买 Tiny 商业许可，或替换为 TipTap（MIT）/ Quill 2（BSD-3）。仅内部使用等场景的义务请结合自身情况评估。
+- **TinyMCE 8** 随富文本页面的异步包分发。编辑器通过 `licenseKey="gpl"` 使用 [GPL-2.0-or-later](https://www.tiny.cloud/docs/tinymce/latest/license-key/)。如果整个应用受 GPL 约束，分发时就不能附加 MITNC 的排除条款。要按 MITNC 分发这种组合，请先取得适用的 Tiny 商业许可或更换编辑器。
 - **Cesium**：Apache-2.0（构建产物已随附许可副本 `dist/Cesium/LICENSE.md`）。GitHub Pages 产线的 Cesium 运行时目录与 pdf.js cmaps / 字体从 jsDelivr 加载，不再拷进产物（`config/staticCdn.ts`；`UMI_STATIC_CDN=none` 可关闭）；其余产线仍自托管。在以响应头下发 CSP 的平台（Vercel、Cloudflare Pages、Docker 的 nginx）上把 `UMI_STATIC_CDN` 设成某个地址时，还要把该 CDN 源加进平台的响应头 CSP（`vercel.json`、`public/_headers`、`nginx/security-headers.conf`）；随仓库提供的响应头副本不含 CDN，否则这些资源会被拦。
 - **演示媒体**：仓库内的演示音频、PDF、视频封面与业务数据均为项目自制（业务数据由 `src/demo` 在浏览器内以固定种子确定性生成），仅作演示用途；视频播放器页的示例视频运行时引用 xgplayer 官方演示 CDN，不随仓库分发。
 - 完整依赖许可清单见 [THIRD-PARTY-NOTICES.md](./THIRD-PARTY-NOTICES.zh-CN.md)。
@@ -198,4 +198,8 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 ## License
 
-[MIT](./LICENSE) © 2024-present Li Shuai (Jerry)
+[MIT + NO CLAUDE (MITNC-1.0)](./LICENSE) © 2024-present Li Shuai (Jerry)
+
+项目自有代码和资源采用 [MITNC-1.0](https://github.com/the-shop/mitnc)，保留了 MIT 的宽松授权，但第 2 条排除了 Anthropic 等指定主体。再分发时须保留版权和许可声明，并沿用排除条款。
+
+此前按 MIT 发布的内容仍适用[原 MIT 授权](./LICENSE-MIT)。已有第三方贡献保留原许可。

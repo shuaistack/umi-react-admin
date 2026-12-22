@@ -1,6 +1,6 @@
 {
   "private": true,
-  "description": "Open-source admin template on Umi Max 4, React 19 and Ant Design 6: Cesium/OpenLayers maps, dark mode, i18n and a coherent live-data CRUD demo",
+  "description": "Source-available admin template on Umi Max 4, React 19 and Ant Design 6: Cesium/OpenLayers maps, dark mode, i18n and a coherent live-data CRUD demo",
   "keywords": [
     "react",
     "antd",
@@ -20,7 +20,7 @@
     "type": "git",
     "url": "git+https://github.com/shuaistack/umi-react-admin.git"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "Jerry - li <lishuai4415@gmail.com>",
   "scripts": {
     "analyze": "cross-env ANALYZE=1 max build",
