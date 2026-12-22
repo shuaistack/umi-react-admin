@@ -69,7 +69,7 @@ export default {
   'video.source':
     'Video: xgplayer official demo footage (loaded from their CDN at runtime, not distributed with the repo). The poster is made for this project.',
   'audio.title': 'Synthesized sample',
-  'audio.source': 'Source: synthesized for this project (scripted melody) · License: MIT, with the project',
+  'audio.source': 'Synthesized for this project (scripted melody) · MITNC-1.0',
   'audio.mode.waves': 'Waves',
   'audio.mode.bars': 'Bars',
   'audio.mode.lightning': 'Lightning',

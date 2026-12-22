@@ -2,7 +2,7 @@
 
 > 英文主文档：[THIRD-PARTY-NOTICES.md](./THIRD-PARTY-NOTICES.md)；本文件为其完整中文副本，两者同步维护。
 
-本项目按 MIT 分发（见 [LICENSE](./LICENSE)）。本文件汇总分发物中涉及的第三方组件与资源。
+项目自有代码和资源采用 [MITNC-1.0](./LICENSE)。[原 MIT 授权](./LICENSE-MIT) 继续有效。第三方贡献、依赖和数据保留各自的许可。
 
 ## 依赖许可汇总
 
@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | React / antd / @ant-design/\* / @umijs/max | MIT |  |
 | Cesium | Apache-2.0 | 构建产物随附许可副本（`dist/Cesium/LICENSE.md`），满足 Apache-2.0 第 4 条再分发要求 |
-| TinyMCE 8 | GPL-2.0-or-later / Tiny 商业双许可 | 自托管：随构建产物分发（仅富文本路由的异步 chunk），编辑器以 `license_key: 'gpl'` 运行；对外提供含 TinyMCE 的产物即构成分发，须遵守 GPL，闭源商用请购买 Tiny 许可或替换（见 README「第三方许可说明」） |
+| TinyMCE 8 | GPL-2.0-or-later / Tiny 商业双许可 | 自托管，使用 GPL 模式。受 GPL 约束的作品不能附加 MITNC 的排除条款。详见[分发要求](./README.zh-CN.md#第三方许可说明)。 |
 | @turf/union、@turf/helpers | MIT | 按需引入；已避免整包 `@turf/turf` 带来的 AGPL（marchingsquares）/EPL（jsts）传递组件 |
 | OpenLayers | BSD-2-Clause |  |
 | xgplayer / xgplayer-music / wavesurfer.js | MIT | 视频播放器页的示例视频/海报运行时引用 xgplayer 官方演示 CDN；音频页使用项目自制素材 |
@@ -23,19 +23,19 @@
 
 | 资源 | 来源 | 许可 |
 | --- | --- | --- |
-| `public/audio/audio.wav`、`public/audio/stereo.wav` | 项目自制（`scripts/make-demo-audio.mjs` 合成） | 随项目 MIT |
-| `src/demo/`（演示数据生成器与词库） | 项目自制演示数据 | 随项目 MIT |
-| `public/logo.svg`、`public/favicon.svg`、`public/favicon.ico`、`public/apple-touch-icon.png` | 项目自制标识（监测雷达图形；ICO/PNG 由 `scripts/make-icons.mjs` 从两份 SVG 确定性栅格化） | 随项目 MIT |
-| `public/_headers`、`public/_redirects`、`public/api-not-configured.json` | 项目自制的部署配置（Cloudflare Pages 响应头与 `/api` 改写） | 随项目 MIT |
-| `public/demo/users-*.xlsx`、`docs/demo/screenshots/` | 项目自制（Excel 样例由 `scripts/make-demo-samples.mjs` 确定性生成；截图为本项目 UI 走查产出） | 随项目 MIT |
-| 音频播放器页的歌词与唱片/背景 | 项目自制（自写示例 LRC；唱片与背景为纯 CSS 绘制） | 随项目 MIT |
+| `public/audio/audio.wav`、`public/audio/stereo.wav` | 项目自制（`scripts/make-demo-audio.mjs` 合成） | MITNC-1.0 |
+| `src/demo/`（演示数据生成器与词库） | 项目自制演示数据 | MITNC-1.0 |
+| `public/logo.svg`、`public/favicon.svg`、`public/favicon.ico`、`public/apple-touch-icon.png` | 项目自制标识（监测雷达图形；ICO/PNG 由 `scripts/make-icons.mjs` 从两份 SVG 确定性栅格化） | MITNC-1.0 |
+| `public/_headers`、`public/_redirects`、`public/api-not-configured.json` | 项目自制的部署配置（Cloudflare Pages 响应头与 `/api` 改写） | MITNC-1.0 |
+| `public/demo/users-*.xlsx`、`docs/demo/screenshots/` | 项目自制（Excel 样例由 `scripts/make-demo-samples.mjs` 确定性生成；截图为本项目 UI 走查产出） | MITNC-1.0 |
+| 音频播放器页的歌词与唱片/背景 | 项目自制（自写示例 LRC；唱片与背景为纯 CSS 绘制） | MITNC-1.0 |
 | 视频播放器页示例视频/海报 | xgplayer 官方演示 CDN（字节跳动文档示例资源） | 页面运行时引用，不随仓库分发 |
 | `src/demo/deviceSites.ts`（由 `scripts/build-map-data.mjs` 生成） | 取自 [GeoNames](https://www.geonames.org/) `cities1000`（经 npm `cities-with-1000`）与 `cities.json`，以及 [Natural Earth](https://www.naturalearthdata.com/) 1:10m 建成区与国界。只保留坐标（取整并加扰动），不复制地名或其他属性 | GeoNames：CC BY 4.0（署名：GeoNames，geonames.org）。Natural Earth：公有领域 |
 | `public/data/map/la-cells.json`、`public/data/map/us-cell-grid.json`（由 `scripts/map-data/build.mjs` 生成） | [OpenCelliD](https://opencellid.org/) cell_towers 全量导出，取自 Hugging Face 公开镜像 `yuiseki/opencellid` 的 2026-10-06 快照；裁到洛杉矶盆地 / 汇总成 0.05° 全美网格 | CC BY-SA 4.0（署名：OpenCelliD Project）。衍生文件按相同许可再分发，详见 `public/data/map/DATA_SOURCES.md` |
 | `public/data/map/lalb-ais.json` | NOAA 海岸管理办公室与美国海岸警卫队 Nationwide AIS 2024，2024-06-12 当日文件，裁到圣佩德罗湾 15:00–18:00 UTC | 美国政府作品，CC0 1.0 / 公有领域（署名：NOAA Office for Coastal Management） |
 | `public/data/map/la-drive.json` | OSRM 公开演示服务按 OpenStreetMap 道路算出的驾车路线 | ODbL 1.0，© OpenStreetMap contributors |
 | `public/data/map/us-places.json` | Natural Earth 1:10m 居民点（美国，都市区人口 10 万以上） | 公有领域 |
-| 测向定位页的测向站（`src/pages/Map/Shared/dfModel.ts`） | 项目假设的站址，放在圣佩德罗湾沿岸三处（圣佩德罗山、玛丽皇后号、海豹滩）；方位是对真实 AIS 位置模拟测得的 | 项目自制，MIT |
+| 测向定位页的测向站（`src/pages/Map/Shared/dfModel.ts`） | 项目假设的站址，放在圣佩德罗湾沿岸三处（圣佩德罗山、玛丽皇后号、海豹滩）；方位是对真实 AIS 位置模拟测得的 | 项目自制，MITNC-1.0 |
 | OpenLayers 页底图瓦片 | OpenStreetMap 标准瓦片（浅色 / 暗色是在同一套瓦片上加 CSS 滤镜） | 页面运行时引用，不随仓库分发。地图数据 © OpenStreetMap 贡献者（ODbL）。地图右下角显示署名 |
 | Cesium 场景远景夜间灯光层（约 160 km 以上显示） | NASA VIIRS「黑色大理石」夜间灯光，经 NASA GIBS（`gibs.earthdata.nasa.gov`）免 Key 提供 | 页面运行时引用，不随仓库分发。NASA 影像属美国政府作品，为公有领域；地球署名栏显示 NASA Earth Observatory / NOAA NGDC |
 

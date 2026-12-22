@@ -6,6 +6,10 @@ Maintained in the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) forma
 
 ## [Unreleased]
 
+### License
+
+- Project-owned code and assets now use the source-available [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE). [Prior MIT grants](./LICENSE-MIT) and third-party licenses remain in effect.
+
 ### Review fixes: light theme, 3D maps and the audio page (2026-12-19)
 
 - **Dashboard (light theme)**: the KPI / alarm trend / "Needs me" block no longer turns into a black panel in the light theme. `ConsoleZone` now follows the site theme (dark only when the site is dark) and switches live with the theme toggle. The spectrum coverage card follows the theme the same way
