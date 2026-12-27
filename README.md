@@ -8,7 +8,7 @@
 
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE) [![Deploy](https://github.com/shuaistack/umi-react-admin/actions/workflows/deploy.yml/badge.svg?branch=master)](https://github.com/shuaistack/umi-react-admin/actions/workflows/deploy.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE) [![Deploy](https://github.com/shuaistack/umi-react-admin/actions/workflows/deploy.yml/badge.svg?branch=master)](https://github.com/shuaistack/umi-react-admin/actions/workflows/deploy.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
 
 `umi-react-admin` is a source-available admin template built on **Umi Max 4 + React 19 + Ant Design 6 + ProComponents**. Unlike most templates, its demo tells **one coherent story**: a fictional IoT monitoring platform — 243 stations, ~90 days of alarms, tickets derived from those alarms, 86 operators with role-based permissions and audit logs. Every number on the dashboard is aggregated live from those records, and holds up to scrutiny.
 
@@ -196,8 +196,8 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 ## License
 
-[MIT + NO CLAUDE (MITNC-1.0)](./LICENSE) © 2024-present Li Shuai (Jerry)
+[MIT + No Capture (MITNC-1.1)](./LICENSE) © 2024-present Li Shuai (Jerry)
 
-The [MITNC-1.0 license](https://github.com/the-shop/mitnc) grants MIT-style permissions for project-owned code and assets, subject to the Anthropic exclusion in Section 2. Redistributors must preserve the notices and pass on the exclusion.
+The [MITNC-1.1 license](https://github.com/the-shop/mitnc) grants MIT-style permissions for project-owned code and assets, subject to the behavior-based exclusion in Section 2 (asymmetric research restrictions and VIP gating). Redistributors must preserve the notices and pass on the exclusion.
 
 [Earlier MIT grants](./LICENSE-MIT) remain valid for material already released under MIT. Existing third-party contributions retain their original terms.

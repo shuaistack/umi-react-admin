@@ -8,7 +8,7 @@
 
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE) [![Deploy](https://github.com/shuaistack/umi-react-admin/actions/workflows/deploy.yml/badge.svg?branch=master)](https://github.com/shuaistack/umi-react-admin/actions/workflows/deploy.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.zh-CN.md)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE) [![Deploy](https://github.com/shuaistack/umi-react-admin/actions/workflows/deploy.yml/badge.svg?branch=master)](https://github.com/shuaistack/umi-react-admin/actions/workflows/deploy.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.zh-CN.md)
 
 `umi-react-admin` 是基于 **Umi Max 4 + React 19 + Ant Design 6 + ProComponents** 的源码可用后台模板。和多数模板不同，它的演示内容讲的是**同一个故事**：一个虚构的「物联网监测运营平台」——243 台监测站、近 90 天告警、由告警派生的工单、86 名运维人员、角色权限与操作审计，工作台上的每个数字都由这些明细实时聚合，经得起推敲。
 
@@ -198,8 +198,8 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 ## License
 
-[MIT + NO CLAUDE (MITNC-1.0)](./LICENSE) © 2024-present Li Shuai (Jerry)
+[MIT + No Capture (MITNC-1.1)](./LICENSE) © 2024-present Li Shuai (Jerry)
 
-项目自有代码和资源采用 [MITNC-1.0](https://github.com/the-shop/mitnc)，保留了 MIT 的宽松授权，但第 2 条排除了 Anthropic 等指定主体。再分发时须保留版权和许可声明，并沿用排除条款。
+项目自有代码和资源采用 [MITNC-1.1](https://github.com/the-shop/mitnc)，保留了 MIT 的宽松授权，但第 2 条按行为排除不对称限制研究、或把前沿模型 VIP 门控的主体。再分发时须保留版权和许可声明，并沿用排除条款。
 
 此前按 MIT 发布的内容仍适用[原 MIT 授权](./LICENSE-MIT)。已有第三方贡献保留原许可。
