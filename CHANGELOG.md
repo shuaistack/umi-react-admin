@@ -8,7 +8,8 @@ Maintained in the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) forma
 
 ### License
 
-- Project-owned code and assets now use the source-available [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE). [Prior MIT grants](./LICENSE-MIT) and third-party licenses remain in effect.
+- Project-owned code and assets now use the source-available [MIT + No Capture License (MITNC-1.1)](./LICENSE), replacing MITNC-1.0: the exclusion is now behavior-based (asymmetric research restrictions and VIP gating) instead of naming a single company. [Prior MIT grants](./LICENSE-MIT) and third-party licenses remain in effect.
+- Project-owned code and assets previously used the source-available [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE). [Prior MIT grants](./LICENSE-MIT) and third-party licenses remain in effect.
 
 ### Review fixes: light theme, 3D maps and the audio page (2026-12-19)
 
