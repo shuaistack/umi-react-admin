@@ -1,0 +1,1 @@
+.audio-wb-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}@media(min-width:1200px){.audio-wb-grid{grid-template-columns:300px minmax(0,1fr)}}
