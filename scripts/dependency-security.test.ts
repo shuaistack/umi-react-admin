@@ -72,7 +72,7 @@ describe('真实安装依赖的安全修复', () => {
     expect(packages.filter((id) => removed.some((name) => id.startsWith(`${name}@`)))).toEqual([]);
     expect(packages.filter((id) => id.startsWith('uuid@'))).toEqual(['uuid@11.1.1']);
     expect(packages.filter((id) => id.startsWith('postcss-selector-parser@'))).toEqual([
-      'postcss-selector-parser@7.1.6',
+      'postcss-selector-parser@7.1.8',
     ]);
     expect(packages.filter((id) => /^react-router(?:-dom)?@6\./.test(id))).toEqual([]);
     expect(packages).toContain('react-router@7.18.7');
@@ -127,7 +127,7 @@ describe('真实安装依赖的安全修复', () => {
 
   it('selector parser 保留普通选择器并处理公告中的扁平 class token', () => {
     const name = 'postcss-selector-parser';
-    const parser = context(name, '7.1.6')(name) as () => {
+    const parser = context(name, '7.1.8')(name) as () => {
       processSync: (input: string) => string;
       astSync: (input: string) => { first: { nodes: { type: string }[] } };
     };
